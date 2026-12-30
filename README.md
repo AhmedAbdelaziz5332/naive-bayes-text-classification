@@ -27,7 +27,7 @@ Training accuracy of 1.0 against 0.82 on the test set is the expected Naive Baye
 
 ## Data
 
-85 short news-style sentences labelled with one of four classes: Technology (30), Politics (21), Entertainment (19), Sports (15). The dataset is small and synthetic, and its CSV (`synthetic_text_data.csv`) is not in this repository - the notebook reads it from `Downloads/synthetic_text_data.csv`. Any two-column CSV with `text` and `label` columns works.
+85 short news-style sentences labelled with one of four classes: Technology (30), Politics (21), Entertainment (19), Sports (15). The dataset is small and synthetic, and its CSV `synthetic_text_data.csv`) is included in this repository at `synthetic_text_data.csv`. Any two-column CSV with `text` and `label` columns works.
 
 ## Steps
 
